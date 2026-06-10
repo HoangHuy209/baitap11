@@ -1,0 +1,53 @@
+.container {
+  width: 700px;
+  min-height: 350px;
+  margin: 50px auto;
+  padding: 40px;
+  background-color: white;
+  text-align: center;
+}
+
+.input-area {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.input-area input {
+  width: 400px;
+  height: 35px;
+  font-size: 24px;
+  padding-left: 10px;
+}
+
+.input-area button {
+  height: 40px;
+  font-size: 22px;
+  padding: 0 20px;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 60px;
+}
+
+.list-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 26px;
+}
+
+.delete-button {
+  font-size: 18px;
+  padding: 5px 15px;
+  cursor: pointer;
+}

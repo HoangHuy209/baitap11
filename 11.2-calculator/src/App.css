@@ -1,0 +1,40 @@
+.calculator-container {
+  width: 330px;
+  margin: 80px auto;
+  padding: 10px;
+  background-color: white;
+  font-size: 20px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.form-row label {
+  width: 85px;
+}
+
+.form-row input {
+  flex: 1;
+  height: 24px;
+  font-size: 16px;
+}
+
+.form-row select {
+  width: 55px;
+  height: 28px;
+  font-size: 16px;
+}
+
+.button-row {
+  margin-left: 85px;
+  margin-bottom: 6px;
+}
+
+.button-row button {
+  font-size: 16px;
+  padding: 4px 15px;
+  cursor: pointer;
+}
